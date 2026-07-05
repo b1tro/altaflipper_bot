@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locale lang="ru">
+    <s key="lang_name">🇷🇺 Русский</s>
+    <s key="choose_language">🌐 Выберите язык / Choose language / Оберіть мову:</s>
+    <s key="language_set">✅ Язык установлен: Русский</s>
+
+    <s key="access_request_sent">📨 Заявка на использование бота отправлена.
+Ожидайте подтверждения администратора.</s>
+    <s key="access_request_admin">🆕 Заявка на доступ
+👤 {full_name}
+🔗 @{username}
+🆔 {user_id}</s>
+    <s key="access_approved_btn">✅ Одобрить</s>
+    <s key="access_declined_btn">❌ Отклонить</s>
+    <s key="access_approved_admin">✅ Пользователь одобрен</s>
+    <s key="access_declined_admin">❌ Пользователь отклонён</s>
+    <s key="access_declined_user">❌ В доступе отказано</s>
+
+    <s key="main_menu">💼 Депозит: ${free} свободно{frozen_part}
+📊 Активных: {active_sessions} сессий
+👥 Аккаунтов: {accounts_count}</s>
+    <s key="main_menu_frozen">, ${frozen} заморожено</s>
+
+    <s key="btn_start_trading">🚀 Начать торговлю</s>
+    <s key="btn_my_accounts">👥 Мои аккаунты</s>
+    <s key="btn_active_sessions">📊 Активные сессии</s>
+    <s key="btn_deposit">💰 Пополнить</s>
+    <s key="btn_notifications">🔔 Уведомления</s>
+    <s key="btn_instruction">📖 Инструкция</s>
+    <s key="btn_support">🆘 Поддержка</s>
+    <s key="btn_stats">📈 Статистика</s>
+    <s key="btn_referrals">👥 Рефералка</s>
+    <s key="btn_language">🌐 Язык</s>
+    <s key="btn_admin">🛠 Панель управления</s>
+    <s key="btn_profile">👤 Профиль</s>
+    <s key="btn_how_it_works">❓ Как это работает</s>
+    <s key="btn_withdraw">💸 Вывести баланс</s>
+    <s key="btn_change_language">🌐 Сменить язык</s>
+    <s key="btn_admin_broadcast">📣 Рассылка</s>
+    <s key="btn_admin_codes">🎟 Коды входа</s>
+    <s key="btn_admin_refs">👥 Рефералы</s>
+    <s key="btn_admin_frozen">🔒 Заморожено</s>
+    <s key="btn_admin_trade_start">▶️ Включить торговлю на аккаунте</s>
+    <s key="btn_back">⬅️ Назад</s>
+    <s key="btn_refresh">🔄 Обновить</s>
+    <s key="btn_back_to_language">⬅️ К выбору языка</s>
+    <s key="btn_continue">▶️ В меню</s>
+    <s key="btn_cancel">❌ Отмена</s>
+    <s key="btn_confirm">✅ Подтвердить</s>
+    <s key="btn_ref_withdraw">💸 Вывести</s>
+    <s key="btn_ref_invitees">👥 Мои инвайты</s>
+    <s key="btn_ref_set_channel">📣 Мой канал для рефов</s>
+    <s key="btn_ref_set_warmup">🔥 Статья «как прогревать»</s>
+
+    <s key="ask_invite_code">🔐 Введите код приглашения.
+
+Код можно получить:
+• у администратора
+• у пользователя, который вас пригласил (реферальный код)</s>
+    <s key="invite_code_not_found">❌ Такого кода не существует. Попробуйте ещё раз.</s>
+    <s key="invite_code_exhausted">❌ Этот код уже использован максимальное число раз. Попросите у владельца новый или другой код.</s>
+    <s key="invite_code_disabled">❌ Этот код отключён. Попросите другой.</s>
+    <s key="invite_code_self">❌ Нельзя использовать собственный код.</s>
+    <s key="invite_code_invalid">❌ Введите корректный код.</s>
+    <s key="invite_code_ok_admin">✅ Код принят. Добро пожаловать!</s>
+    <s key="invite_code_ok_ref">✅ Код принят. Вы добавлены как реферал @{nick}.</s>
+
+    <s key="ref_program">👥 Реферальная программа
+
+💰 Всего заработано: ${earned}
+💵 Доступно к выводу: ${available}
+👤 Рефералы: {used} / {max_inv}
+🎁 Бонус новым рефералам: {ref_bonus}
+
+🔗 Ваша реф-ссылка:
+{link}
+
+🎟 Или код вручную:
+<code>{code}</code></s>
+    <s key="ref_pending_note">⏳ У вас есть заявка на вывод ${amount}. Она ожидает обработки.</s>
+    <s key="ref_invitees_header">👥 Ваши приглашённые ({used} из {max_inv}):</s>
+    <s key="ref_invitees_empty">Пока никто не присоединился по вашему коду.</s>
+    <s key="ref_invitees_total">Итого с них: ${total}</s>
+    <s key="ref_withdraw_has_pending">⏳ У вас уже есть необработанная заявка на ${amount}. Дождитесь её обработки.</s>
+    <s key="ref_withdraw_below_min">❌ Минимальная сумма вывода: ${min}. Доступно: ${available}.</s>
+    <s key="ref_withdraw_ask_wallet">💸 Доступно: ${available}
+
+Введите адрес BEP-20 USDT для вывода:</s>
+    <s key="ref_withdraw_invalid_wallet">❌ Адрес BEP-20 должен начинаться с 0x и быть длиной 42 символа. Попробуйте ещё раз.</s>
+    <s key="ref_withdraw_created">✅ Заявка на вывод ${amount} создана.
+Адрес: <code>{wallet}</code>
+
+Дождитесь подтверждения от админа — сумма списывается с баланса только после выплаты.</s>
+    <s key="ref_payout_paid">✅ Выплата ${amount} по реф-программе подтверждена.
+Спасибо! Сумма списана с баланса «Доступно к выводу».</s>
+    <s key="ref_payout_declined">❌ Заявка на вывод ${amount} отклонена.
+Сумма осталась на «Доступно к выводу» — можно подать заявку заново.</s>
+
+    <s key="session_stopped_kill_switch">🛑 Торговля по аккаунту <b>{name}</b> остановлена.
+
+Сработал стоп-лосс по просадке: убыток сессии {profit} превысил порог {threshold}.
+Бот закрыл всё, чтобы не углублять минус.
+
+Баланс на момент остановки: ${current}
+Профит за сессию: {profit}
+Возврат залога: ${refund}</s>
+
+    <s key="account_line_trading_inline">🟡 трейдит</s>
+    <s key="account_line_queued_inline">⏳ в очереди</s>
+    <s key="account_line_blocked_inline">🔒 заблокирован</s>
+    <s key="account_line_free_inline">🟢 свободен</s>
+    <s key="acc_status_trading_token">▶️ {symbol}</s>
+    <s key="acc_status_queued_token">⏳ {symbol}</s>
+
+    <s key="session_status_trading">▶️ Торгует</s>
+    <s key="session_status_queued">⏳ В очереди</s>
+    <s key="session_queue_position">📍 Место в очереди: {pos} из {total}</s>
+    <s key="session_time_profit">Время: {duration} | Профит: {pnl}</s>
+
+    <s key="main_menu_header">📒 Данный бот создан для извлечения максимальной прибыли с 0 комиссии на MEXC
+
+Наш канал {channel}</s>
+    <s key="stats_header">📊 Статистика серверов</s>
+    <s key="stats_server_n">Сервер {n}</s>
+    <s key="stats_server_free">⚪ Свободен</s>
+    <s key="stats_server_uptime">{profit} · ⏱ {uptime} · {n_trades} сделок</s>
+    <s key="stats_server_delay">🕒 Ср. задержка: {avg} сек</s>
+    <s key="stats_24h_header">📅 За последние 24 часа:</s>
+    <s key="stats_24h_row">{symbol}: {amount} ({n} сессий)</s>
+    <s key="stats_24h_total">💰 Всего за 24ч: {amount}</s>
+    <s key="stats_24h_top">🔥 Топ токен: {symbol}</s>
+    <s key="stats_24h_empty">Пока нет завершённых сессий.</s>
+    <s key="stats_top_header">🏆 Топ токены:</s>
+    <s key="stats_top_row">{symbol}{fire} ({amount}$/день)</s>
+    <s key="stats_top_footer">Это средние результаты со всех сессий за последние 24 часа при максимальном балансе❗️</s>
+    <s key="stats_top_empty">Пока недостаточно данных по сделкам за последние 24 часа.</s>
+    <s key="stats_hour_header">🏆 Топ токены</s>
+    <s key="stats_hour_row">{symbol}: {amount}/ч.</s>
+    <s key="stats_hour_max_proj">(При максимальном объеме ${vol})</s>
+    <s key="stats_hour_max_unknown">(При максимальном объеме: неизвестно)</s>
+    <s key="stats_hour_empty">Пока нет данных за последний час.</s>
+    <s key="hot_token_broadcast">🔥 <b>Горячий токен: {symbol}</b>
+
+Сейчас торгует сессий: <b>{sessions}</b>
+Средняя за час: <b>{avg}/ч</b>
+{max_line}</s>
+    <s key="hot_token_max_proj">При максимальном объёме: <b>${vol}</b></s>
+    <s key="hot_token_max_unknown">При максимальном объёме: <b>неизвестно</b></s>
+    <s key="hot_token_btn_stats">📊 Открыть статистику</s>
+    <s key="hot_token_btn_choose">🎯 Выбрать токен</s>
+    <s key="hot_token_btn_mute">🔕 Отключить такие уведомления</s>
+    <s key="hot_token_muted">Окей, больше не будем уведомлять о горячих токенах. Включить обратно — в Профиле → Уведомления.</s>
+
+    <s key="start_no_tokens_left">❌ По этому аккаунту все токены уже торгуются. Дождитесь завершения сессии или выберите другой аккаунт.</s>
+    <s key="start_token_already_active">❌ По аккаунту <b>{name}</b> уже идёт сессия по {symbol}. Запуск второй такой же запрещён.</s>
+    <s key="start_token_race">❌ По этому аккаунту уже запущена сессия по {symbol}.</s>
+
+    <s key="accounts_empty">📭 У вас пока нет добавленных аккаунтов.</s>
+    <s key="accounts_header">👥 Ваши аккаунты:</s>
+    <s key="account_line_free">#{n} <b>{name}</b> — ${balance} • 🟢 свободен</s>
+    <s key="account_line_trading">#{n} <b>{name}</b> — ${balance} • 🟡 трейдит</s>
+    <s key="account_line_risk">#{n} <b>{name}</b> — ${balance} • 🔴 требует risk confirmation</s>
+    <s key="btn_add_account">➕ Добавить аккаунт</s>
+    <s key="add_account_ask_token">🔑 Отправьте токен аккаунта (начинается с WEB...).</s>
+    <s key="btn_where_to_get_token">❓ Где достать токен?</s>
+    <s key="token_invalid_prefix">❌ Токен должен начинаться с <b>WEB</b>.</s>
+    <s key="token_check_failed">❌ Не удалось получить баланс по этому токену. Проверьте правильность.</s>
+    <s key="token_duplicate">❌ Этот токен уже привязан к аккаунту <b>{name}</b>. Добавьте другой.</s>
+    <s key="account_added">✅ Аккаунт <b>{name}</b> добавлен.
+💵 Текущий баланс: ${balance}</s>
+    <s key="account_edit_ask_token">🔑 Отправьте новый токен для аккаунта #{n} (начинается с WEB...).</s>
+    <s key="account_deleted">🗑 Аккаунт #{n} удалён.</s>
+    <s key="account_refreshed">🔄 Баланс аккаунта #{n}: ${balance}</s>
+    <s key="account_invalid">⚠️ Аккаунт #{n} невалиден.</s>
+    <s key="ask_account_name">✏️ Введите название аккаунта.</s>
+
+    <s key="sessions_empty">📭 Активных сессий нет.</s>
+    <s key="sessions_header">📊 Активные сессии:</s>
+    <s key="session_line"><b>{name}</b> · {symbol}
+{bar}  {pct}%
+${current} → ${target}  ({pnl})</s>
+
+    <s key="deposit_ask_amount">💰 Введите сумму пополнения в USDT (минимум 1, максимум 2 знака после запятой).</s>
+    <s key="deposit_amount_invalid">❌ Неверная сумма. Минимум 1, максимум 2 знака после запятой.</s>
+    <s key="deposit_invoice">💳 Переведите ровно <b>${amount}</b> USDT в сети <b>BEP20</b> на адрес:
+<code>{wallet}</code>
+
+⏳ Ожидание оплаты: {minutes} минут.
+ℹ️ Идентификация платежа по точной сумме — отправляйте без округления.</s>
+    <s key="deposit_credited">✅ Пополнение получено: +${amount} USDT</s>
+    <s key="deposit_expired">⏳ Время ожидания платежа истекло.</s>
+
+    <s key="notif_status_on">🔔 Уведомления: ВКЛ</s>
+    <s key="notif_status_off">🔕 Уведомления: ВЫКЛ</s>
+    <s key="notif_description">Приходят служебные уведомления и итог по завершению трейдинга.</s>
+    <s key="btn_notif_on">🔔 Включить</s>
+    <s key="btn_notif_off">🔕 Выключить</s>
+
+    <s key="instruction_text">📖 <b>Инструкция</b>
+
+1️⃣ Откройте сайт MEXC в браузере, авторизуйтесь.
+2️⃣ Откройте DevTools → Application → Cookies.
+3️⃣ Найдите cookie <code>uc_token</code> (значение начинается с <b>WEB</b>).
+4️⃣ Скопируйте значение и добавьте как новый аккаунт в боте.
+
+💼 Баланс на MEXC выступает залогом ({pct}% от цели). Пример: при цели $500 баланс должен быть не меньше ${need}.</s>
+
+    <s key="support_text">🆘 Поддержка: @{username}</s>
+
+    <s key="stats_header">📈 Статистика за 3 часа:</s>
+    <s key="stats_line">{symbol}: {amount}</s>
+    <s key="stats_total">💰 ИТОГО за 3 часа: {amount}</s>
+    <s key="stats_empty">Пока нет сессий за этот период.</s>
+
+    <s key="start_no_accounts">📭 Нет свободных аккаунтов. Добавьте аккаунт в разделе «Мои аккаунты».</s>
+    <s key="start_pick_account">👥 Выберите аккаунт:</s>
+    <s key="start_pick_token">🪙 Выберите токен:</s>
+    <s key="token_load_empty">🟢 свободен</s>
+    <s key="token_load_low">🟢 свободен</s>
+    <s key="token_load_mid">🟡 очередь {n}</s>
+    <s key="token_queue_suffix"> · {n} в очереди</s>
+    <s key="token_load_high">🔴 очередь {n}</s>
+    <s key="start_ask_target">🎯 Текущий баланс: <b>${balance}</b>
+Введите цель в $ (мин ${min}, макс ${max}).</s>
+    <s key="start_target_invalid">❌ Неверная цель. Допустимо ${min}–${max}.</s>
+    <s key="start_ask_leverage">⚡ Введите плечо ({min}–{max}). Доступно по токену: {max}.</s>
+    <s key="start_leverage_invalid">❌ Плечо вне допустимого диапазона. Минимум 1, максимум доступен по токену.</s>
+    <s key="start_confirm">🧾 Подтвердите запуск:
+👤 Аккаунт: <b>{name}</b>
+🪙 Токен: <b>{symbol}</b>
+💵 Баланс: ${balance}
+🎯 Цель: ${target}
+⚡ Плечо: {leverage}x
+🔒 Заморозка: ${freeze}</s>
+    <s key="start_probe_running">🔄 Выполняется проверка перед запуском…
+Делаем тестовый ордер на MEXC, это займёт 2–5 секунд.</s>
+    <s key="start_probe_fail_token">❌ Запуск отменён
+
+MEXC отклонил тестовый ордер. Проверьте параметры и попробуйте снова.</s>
+    <s key="start_probe_fail_risk">⚠️ Запуск отменён
+
+Аккаунт <b>{name}</b> требует прохождения risk-confirmation на MEXC. Зайдите на mexc.com, пройдите верификацию и попробуйте снова.</s>
+    <s key="start_probe_fail_fee">⚠️ Запуск отменён
+
+На токене <b>{symbol}</b> обнаружена ненулевая комиссия — запуск возможен только при нулевых taker/maker.</s>
+    <s key="start_probe_fail_rate_limit">⚠️ Запуск отменён
+
+MEXC временно ограничил частоту запросов по токену <b>{symbol}</b> (Requests are too frequent). Попробуйте запустить через несколько минут.</s>
+    <s key="start_probe_pos_freq_retry">⏱ У вас лимит на открытие позиций
+
+MEXC временно ограничил частоту открытия. Включаю дополнительную задержку и повторю проверку через {wait} сек (попытка {n}/{total}).
+
+Пожалуйста, подождите — не открывайте сделки вручную.</s>
+    <s key="start_probe_fail_pos_freq">⚠️ Запуск отменён
+
+Лимит на открытие позиций по токену <b>{symbol}</b> не отпустил после нескольких попыток. Попробуйте запустить чуть позже.</s>
+    <s key="start_pick_kind">Аккаунт <b>{name}</b> · ${balance}
+
+На чём торгуем?</s>
+    <s key="start_btc_already_active">⚠️ На аккаунте <b>{name}</b> уже идёт BTC-сессия. Дождитесь её завершения.</s>
+    <s key="btc_info">Прокрут 0 комиссии на BTC💵
+
+Каждый месяц мехс выдает 1-30кк 0 комиссий на ПАРУ BTC/USDT
+
+Примерный доход:
+200-400$/5кк комиссий
+
+❗️Правила/обьяснение❗️
+
+- Как только у вас появилась комиссия - НЕ ТОРГУЙТЕ НА ЭТОЙ ПАРЕ, ведь если вы начнете торговать САМИ, то мехс снимет комиссию
+
+- Бот начнет открут ТОЛЬКО в момент хорошего рынка (Это происходит ночью и может занять до 2-3 дней, детали @Pnl_mexc_soft)
+
+- ДЛЯ BTC не используется страховой депозит, но перед запуском вам отпишет @Pnl_mexc_soft и попросит добавить кошелек бота
+
+- Минимальный начальный баланс 100$ (если с этим есть трудности - пишите @Pnl_mexc_soft)
+
+Если у вас есть знакомые или несколько аккаунтов - можете добавлять их, они все прокрутятся в +-такой профит
+
+❗️Комиссия БОТА - {pct}% ОТ ЧИСТОГО ДОХОДА❗️</s>
+    <s key="session_stopped_drawdown">⛔ Торговля по аккаунту <b>{name}</b> остановлена: сработала защита от просадки.</s>
+    <s key="session_stopped_fee">⛔ Торговля по аккаунту <b>{name}</b> остановлена: MEXC начислил комиссию по {symbol}. Залог возвращён.</s>
+    <s key="session_stopped_other">⛔ Торговля по аккаунту <b>{name}</b> остановлена по технической причине. Залог возвращён, попробуйте позже.</s>
+    <s key="session_stopped_tech">⛔ Торговля по аккаунту <b>{name}</b> остановлена по техническим причинам. Залог возвращён, попробуйте запустить сессию заново чуть позже.</s>
+    <s key="session_finished">✅ Торговля по аккаунту <b>{name}</b> ({symbol}) успешно завершена — таргет достигнут.</s>
+    <s key="start_btc_pending_approval">⏳ BTC-сессия успешно отправлена в очередь
+
+❗️Внимание❗️
+
+Аккаунт будет находиться в очереди пока не пойдёт хороший рынок (обычно ночью)
+
+Если вы хотите поставить много аккаунтов или у вас есть вопросы — @{support}</s>
+    <s key="start_btc_leverage_clamped">ℹ️ Максимальное плечо для вашего аккаунта ограничено биржей. Плечо снижено до <b>{lev}x</b> — сессия запускается с ним.</s>
+    <s key="session_stopped_zero_fee_low">⛔ BTC-сессия по аккаунту <b>{name}</b> остановлена: аккаунт находится на грани лимита нулевой комиссии</s>
+    <s key="session_stopped_zero_fee_ended">⛔ BTC-сессия по аккаунту <b>{name}</b> остановлена: нулевая комиссия отсутствует на аккаунте</s>
+    <s key="session_stopped_zero_fee_target">✅ BTC-сессия по аккаунту <b>{name}</b> завершена: выбран заданный объём нулевой комиссии. Залог возвращён.</s>
+    <s key="session_stopped_balance_insufficient">⛔ Торговля по аккаунту <b>{name}</b> остановлена: недостаточно средств на MEXC для открытия позиции. Пополните аккаунт MEXC и запустите сессию заново.
+
+Баланс: <b>${current}</b></s>
+    <s key="btc_session_probe_passed">✅ Проверка по аккаунту <b>{name}</b> пройдена. Переключаюсь на боевую позу.</s>
+    <s key="btc_session_loss_restart">⚠️ По аккаунту <b>{name}</b> сделка ушла в минус $${loss} (≥ ${threshold}). Возвращаюсь на пробу.</s>
+    <s key="btc_session_cancelled_by_admin">❌ Ваша сессия по Биткоину на аккаунте <b>{name}</b> отменена администратором. Залог возвращён.</s>
+    <s key="btc_session_approved">✅ Ваша сессия по Биткоину на аккаунте <b>{name}</b> одобрена и поставлена в очередь.</s>
+    <s key="start_probe_fail_leverage">❌ Запуск отменён
+
+MEXC: для <b>{symbol}</b> максимальное плечо <b>{limit}x</b>, а выбрано <b>{lev}x</b>. Уменьшите плечо до <b>{limit}x</b> (или ниже) и попробуйте снова.</s>
+    <s key="start_probe_fail_leverage_nolimit">❌ Запуск отменён
+
+MEXC отклонил тестовый ордер: плечо <b>{lev}x</b> превышает текущий лимит для <b>{symbol}</b>. Попробуйте указать меньшее плечо.</s>
+    <s key="start_probe_fail_leverage_region">❌ Запуск отменён
+
+MEXC ограничивает максимальное плечо для вашего региона до <b>{limit}</b>, а выбранное плечо <b>{lev}x</b> по <b>{symbol}</b> его превышает. Уменьшите плечо и попробуйте снова. Если плечо задаётся ботом — обратитесь в поддержку.</s>
+    <s key="start_probe_fail_other">❌ Запуск отменён
+
+MEXC вернул ошибку:
+<code>{message}</code></s>
+    <s key="start_probe_fail_token_expired">❌ Запуск отменён
+
+Токен аккаунта <b>{name}</b> просрочен (сессия на бирже истекла). Обновите токен в настройках аккаунта и попробуйте снова.</s>
+    <s key="session_stopped_token_expired">🔑 Сессия аккаунта <b>{name}</b> остановлена
+
+Похоже, токен (web_cookie) просрочен — биржа перестала отвечать. Обновите токен в настройках аккаунта и запустите заново.</s>
+    <s key="start_queued">✅ Аккаунт добавлен в очередь на трейдинг.</s>
+    <s key="start_insufficient_deposit">❌ Недостаточно средств на депозите для заморозки. Нужно ${need}, доступно ${have}.</s>
+    <s key="start_insufficient_balance">❌ Недостаточно средств на аккаунте MEXC: ${have}. Для запуска с этим плечом нужно минимум ${need}. Пополните аккаунт MEXC.</s>
+    <s key="start_warmup_warning">⚠️ Убедитесь, что вы достаточно {link} аккаунт.</s>
+    <s key="start_warmup_link_word">прогрели</s>
+    <s key="start_warmup_confirm_btn">✅ Да, прогрел — в очередь</s>
+    <s key="admin_warmup_url_title">🎓 Ссылка «прогрели аккаунт»
+
+Текущий URL:
+{url}</s>
+    <s key="admin_warmup_url_ask">Пришлите новый URL гайда по прогреву аккаунта.</s>
+    <s key="admin_warmup_url_saved">✅ URL обновлён:
+{url}</s>
+    <s key="admin_warmup_url_invalid">❌ Неверный URL. Нужна ссылка вида https://…</s>
+    <s key="admin_warmup_url_btn">🎓 Прогрев: ссылка</s>
+
+    <s key="session_finished_user">🎯 <b>Цель достигнута!</b>
+
+🐾 Игрок · {symbol} / Сервер #{server_n}
+💰 Прибыль: +${profit}
+🕐 Время: {duration}
+📊 Старт: ${start} → Конец: ${end}</s>
+
+    <s key="session_stopped_risk">⚠️ Торговля по аккаунту <b>{name}</b> приостановлена.
+
+MEXC потребовал прохождения risk-confirmation. Зайдите на mexc.com и пройдите верификацию, после этого можно запустить новую сессию.
+
+Баланс на момент остановки: <b>${current}</b></s>
+    <s key="session_stopped_leverage">⚠️ Торговля по аккаунту <b>{name}</b> остановлена.
+
+MEXC снизил доступное плечо по <b>{symbol}</b> ниже выбранного. Запустите новую сессию с меньшим плечом.
+
+Баланс: <b>${current}</b></s>
+    <s key="session_stopped_leverage_limit">⚠️ Торговля по аккаунту <b>{name}</b> остановлена.
+
+MEXC: максимальное плечо по <b>{symbol}</b> — <b>{limit}x</b>, ниже выбранного. Запустите новую сессию с плечом не выше <b>{limit}x</b>.
+
+Баланс: <b>${current}</b></s>
+    <s key="session_stopped_balance">⚠️ Торговля по аккаунту <b>{name}</b> остановлена.
+
+На фьючерсном счёте MEXC недостаточно средств для следующего ордера.
+
+Баланс: <b>${current}</b></s>
+    <s key="session_stopped_balance_low">⚠️ Торговля по аккаунту <b>{name}</b> остановлена.
+
+Не хватает средств для совершения сделок. Проверьте — деньги могут лежать на споте, либо их правда недостаточно.
+
+Нужно на фьючерсах минимум: <b>${need}</b>
+Сейчас доступно: <b>${have}</b>
+Не хватает: <b>${short}</b>
+
+💡 Рекомендуем пополнить на <b>${recommend}</b> (с запасом 15% от минимума).</s>
+    <s key="session_stopped_throttled">🛑 Торговля по аккаунту <b>{name}</b> остановлена.
+
+MEXC ограничил частоту запросов по вашему аккаунту (Requests are too frequent). Продолжать торговлю прямо сейчас нельзя — попробуйте перезапустить позже.
+
+Баланс: <b>${current}</b></s>
+    <s key="session_stopped_pos_freq_limited">🛑 Торговля по аккаунту <b>{name}</b> остановлена.
+
+У вас на аккаунте избыток запросов. Подождите 20+ минут и поставьте с задержкой в 65+ секунд
+
+Наш канал с актуальной информацией: @mexc_softs
+Поддержка: @Pnl_mexc_soft</s>
+    <s key="session_pos_freq_delays_forked">⏱ Частота открытия позиций по аккаунту <b>{name}</b> ограничена биржей.
+
+Чтобы не словить бан, мы увеличили задержку между сделками до <b>{dmin}–{dmax} сек</b> (случайно в этом диапазоне). Сессия продолжает работать, просто сделок будет реже.
+
+Токен: <b>{symbol}</b></s>
+    <s key="session_pos_freq_delays_restored">✅ Задержки по аккаунту <b>{name}</b> возвращены к обычным.
+
+Лимит частоты по токену <b>{symbol}</b> отпустил — сессия снова торгует в штатном темпе.</s>
+    <s key="session_stopped_pos_freq_persist">🛑 Торговля по аккаунту <b>{name}</b> остановлена.
+
+Даже с увеличенной задержкой ({dmin}–{dmax} сек) MEXC продолжает ограничивать частоту открытия позиций по токену <b>{symbol}</b>. Депозит возвращён.
+
+Подождите 20+ минут перед повторным запуском.
+
+Наш канал с актуальной информацией: @mexc_softs
+Поддержка: @Pnl_mexc_soft</s>
+    <s key="session_cooldown_bumped">⏱ Задержка на аккаунт <b>{name}</b> изменена ({old} сек → <b>{new} сек</b>) ✅
+
+<b>Причина:</b> rate limit
+
+MEXC ограничил частоту ордеров конкретно по токену <b>{symbol}</b> на этом аккаунте — из-за этого сделок будет меньше. Можете использовать этот аккаунт для другого токена, где такого ограничения нет.</s>
+    <s key="session_stopped_rate_limit_persistent">🛑 Сессия по аккаунту <b>{name}</b> остановлена.
+
+Повышение задержки до {new_cd} сек не помогло — MEXC продолжает ограничивать запросы по токену <b>{symbol}</b> на вашем аккаунте.
+
+Баланс: <b>${current}</b>
+
+💰 Депозит возвращён на свободный баланс. Попробуйте этот же аккаунт на другом токене или подождите 30–60 минут и запустите снова.</s>
+    <s key="session_stopped_fee">⚠️ Торговля по аккаунту <b>{name}</b> остановлена.
+
+❌ MEXC начал начислять комиссию по <b>{symbol}</b> (taker={taker} maker={maker}).
+Нулевая комиссия слетела — без нее торговля на аккаунте будет блокироваться.
+
+Баланс на момент остановки: ${current}
+Профит за сессию: {profit}
+Возврат залога: ${refund}</s>
+    <s key="session_stopped_other">⚠️ Торговля по аккаунту <b>{name}</b> остановлена.
+
+Причина: <code>{reason}</code>
+
+Баланс: <b>${current}</b></s>
+
+    <s key="admin_menu">⚙️ Панель управления</s>
+    <s key="btn_admin_users">👤 Пользователи</s>
+    <s key="btn_admin_balance">💰 Балансы</s>
+    <s key="btn_admin_tokens">🪙 Токены</s>
+    <s key="btn_admin_servers">🖥 Серверы</s>
+    <s key="btn_admin_wallet">💳 Кошелёк</s>
+    <s key="btn_admin_script">📦 Скрипты</s>
+    <s key="btn_admin_multiplier">✖️ Множитель статистики</s>
+    <s key="btn_admin_default_pct">⚖️ Залог по умолчанию</s>
+    <s key="btn_admin_sessions">📊 Сессии</s>
+    <s key="btn_admin_blocked">🚫 Заблокированные аккаунты</s>
+    <s key="btn_admin_token_stats">📈 Статистика токенов</s>
+    <s key="btn_admin_config">⚙️ Конфигурация</s>
+    <s key="admin_only">⛔ Только для админа.</s>
+
+    <s key="account_blocked_withdraw">🚨 Торговля на аккаунте <b>{name}</b> остановлена.
+
+Обнаружено непредвиденное расхождение баланса.
+Ожидаемый баланс: ${expected}
+Фактический баланс: ${actual}
+Разница: ${delta}
+
+🔒 Залог удержан полностью: ${freeze}
+Аккаунт заблокирован. Свяжитесь с поддержкой.</s>
+
+    <s key="account_blocked_fee">🚨 Торговля на аккаунте <b>{name}</b> остановлена.
+На MEXC обнаружена ненулевая комиссия по {symbol}: taker={taker}, maker={maker}.
+Проверьте статус нулевой комиссии и свяжитесь с поддержкой.</s>
+
+    <s key="not_approved">⏳ Ожидайте подтверждения администратора.</s>
+    <s key="generic_error">⚠️ Произошла ошибка. Попробуйте ещё раз.</s>
+
+    <s key="profile_header">💎 Личный кабинет
+━━━━━━━━━━━━━━━━━━━━
+
+👥 Аккаунтов: {accounts_count} · активных {active_sessions}
+💼 Баланс бота: <b>${balance_total}</b>
+   • Доступно: ${balance_free}
+   • В сессиях: ${balance_frozen}
+💸 Комиссия бота: <b>{fee_pct}%</b>{fee_pct_note}
+
+📅 За 24 часа:
+🎯 Сделок: {trades_24h}
+💰 PnL: {pnl_24h}
+📦 Объём: ${volume_24h}
+
+📊 Всего:
+🎯 Сделок: {trades}
+💰 PnL: {pnl}
+📦 Объём: ${volume}
+🎯 Лимит: ${limit_used} / ${limit_total}
+
+🤝 Рефералка:
+💵 Заработано всего: <b>${ref_earned}</b>
+💼 Доступно к выводу: <b>${ref_available}</b></s>
+    <s key="profile_btc_active">₿ Биткоин-сессий на серверах: <b>{count}</b></s>
+
+    <s key="how_it_works_text">❓ Как это работает
+
+MEXC проводит акцию с нулевыми комиссиями. За счет этого наш софт может находить спред в цене на фьючерсах и, делая большое количество сделок, выходить в профит.
+
+Наш канал: {channel}
+
+
+2️⃣ Зачем нам нужны -pnl аккаунты?
+
+Нулевая комиссия на MEXC выдаётся старым прогретым аккаунтам и не снимается конкретно на тех MEXC, где за 365 дней более 1500 убытка.
+
+https://futures.mexc.com/analysis
+
+3️⃣ Как работает бот?
+
+Вы добавляете в бота webtoken — и он начинает торговать.
+Он находит спред и делает много транзакций. Примерно рассчитывайте на 0.4$ дохода за сделку.
+
+4️⃣ Сколько я смогу заработать?
+
+Перед началом прокрута нужно прогреть аккаунт — как это правильно сделать: {warmup_url}
+
+После прогрева ставите по 200–900$ дохода в день и каждый день откручиваете +- такую сумму.
+Если открутите слишком много — снимут комиссию или придёт риск-контроль.
+
+5️⃣ Как работает софт?
+
+1) Делаете страховой депозит от 10$
+2) Добавляете webtoken и выбираете токен, который будет торговаться
+3) Включаете и ждёте, пока бот доторгует до нужной цели
+
+К примеру, бот сделал 100 → 1000$. В таком случае чистый доход = 900$, из которых бот возьмёт свой процент (актуальный процент — в поддержке или {channel}).</s>
+
+    <s key="withdraw_choose">💸 Вывод средств
+
+Выберите, какой баланс вывести:
+
+💼 <b>Основной баланс</b>
+Доступно: ${main_avail}
+Мин. вывод: ${main_min}
+
+👥 <b>Реферальный баланс</b>
+Доступно: ${ref_avail}
+Мин. вывод: ${ref_min}</s>
+    <s key="btn_withdraw_main">💼 Основной — ${amount}</s>
+    <s key="btn_withdraw_ref">👥 Реферальный — ${amount}</s>
+    <s key="withdraw_main_below_min">❌ Минимальная сумма вывода: ${min}. Доступно: ${available}.</s>
+    <s key="withdraw_main_has_pending">⏳ У вас уже есть необработанная заявка на ${amount}. Дождитесь её обработки.</s>
+    <s key="withdraw_main_ask_wallet">💸 Доступно к выводу: ${available}
+
+Введите адрес BEP-20 USDT:</s>
+    <s key="withdraw_main_invalid_wallet">❌ Адрес BEP-20 должен начинаться с 0x и быть длиной 42 символа. Попробуйте ещё раз.</s>
+    <s key="withdraw_main_confirm">🔍 Проверьте данные:
+
+Тип: 💼 Основной баланс
+Сумма: ${amount}
+Сеть: USDT BEP-20
+Кошелёк: <code>{wallet}</code>
+
+⚠️ После подтверждения сумма будет заморожена до выплаты.</s>
+    <s key="withdraw_main_created">✅ Заявка на вывод ${amount} создана.
+Адрес: <code>{wallet}</code>
+
+Сумма заморожена. Ожидайте подтверждения админа — обычно до 24 часов.</s>
+    <s key="withdraw_main_paid">✅ Вывод ${amount} выполнен.
+Адрес: <code>{wallet}</code>
+
+Спасибо!</s>
+    <s key="withdraw_main_declined">❌ Заявка на вывод ${amount} отклонена. Сумма возвращена на баланс.</s>
+
+    <s key="btn_admin_main_min_withdraw">💵 Мин. вывод осн. баланса</s>
+
+    <s key="broadcast_ask">📣 Рассылка
+
+Пришлите сообщение, которое нужно разослать всем пользователям:
+• текст (с разметкой)
+• фото / видео / GIF
+• документ / голосовое / стикер
+• медиа-альбом
+
+Кнопки и подписи сохранятся.</s>
+    <s key="broadcast_preview_header">👁 Предпросмотр (так это увидят пользователи).
+Подтвердите рассылку.
+
+📊 Получателей: {recipients}</s>
+    <s key="broadcast_progress">📣 Рассылка идёт…
+
+✅ Доставлено: {ok} / {total}
+🚫 Заблокировали бота: {blocked}
+⚠️ Ошибок: {failed}</s>
+    <s key="broadcast_done">✅ Рассылка завершена
+
+📊 Итого:
+   Получателей: {total}
+   ✅ Доставлено: {ok}
+   🚫 Бот заблокирован: {blocked}
+   ⚠️ Ошибок: {failed}
+   ⏱ Заняло: {duration}</s>
+    <s key="broadcast_cancelled">❌ Рассылка отменена.</s>
+    <s key="btn_broadcast_send">✅ Разослать</s>
+
+    <s key="deposit_admin_log">💰 Зачислено пополнение
+
+Юзер: {user_label}
+Сумма: ${amount}
+TX: <code>{tx}</code>
+Баланс юзера после: ${balance_after}</s>
+    <s key="withdraw_main_admin_log">💸 Заявка на вывод основного баланса
+
+Юзер: {user_label}
+Сумма: ${amount}
+Адрес: <code>{wallet}</code>
+Дата: {date}
+
+Депозит юзера за всё время: ${deposit_total}
+Выведено за всё время: ${withdrawn_all}
+
+Баланс юзера после заморозки: ${balance_after}</s>
+
+    <s key="stop_confirm">🛑 Остановить сессию?
+
+Аккаунт: <b>{name}</b>
+Токен: <b>{symbol}</b>
+Стоимость остановки: <b>${price}</b>
+
+Залог будет возвращён за вычетом комиссии (% от профита).</s>
+    <s key="stop_insufficient">❌ Недостаточно депозита для оплаты стопа. Не хватает ${need}.</s>
+    <s key="stop_done">✅ Сессия остановлена.</s>
+    <s key="session_not_found">Сессия не найдена.</s>
+    <s key="session_not_active">Сессия уже неактивна.</s>
+
+    <s key="session_stopped_by_user">🛑 Сессия по аккаунту <b>{name}</b> остановлена вами.
+
+Баланс: <b>${current}</b></s>
+    <s key="session_stopped_by_admin">🛑 Сессия по аккаунту <b>{name}</b> остановлена администратором.
+
+Баланс: <b>${current}</b></s>
+    <s key="session_error_tech">❌ Сессия по аккаунту <b>{name}</b> остановлена из-за технической ошибки.
+
+Токен: <b>{symbol}</b>
+Баланс: <b>${current}</b>
+
+Админы уже разбираются.</s>
+
+    <!-- ============= WITHDRAW FROM ACCOUNT (WFA) ============= -->
+    <s key="btn_withdraw_from_account">💸 Вывести с аккаунта</s>
+    <s key="btn_coupon">🎟 Купон</s>
+    <s key="wfa_disabled">Эта функция временно недоступна.</s>
+    <s key="wfa_no_accounts">❌ У вас нет добавленных аккаунтов.</s>
+    <s key="wfa_choose_account">💸 <b>Вывод с аккаунта</b>
+
+Выберите аккаунт. На кнопке указан общий баланс — спотовый и фьючерсный вместе.</s>
+    <s key="wfa_choose_wallet">💼 Баланс:
+• Спотовый: <b>{spot}</b>
+• Фьючерсный: <b>{futures}</b>
+• Общий: <b>{total}</b>
+
+⭐️ <b>Инструкция:</b>
+1) Добавьте свой адрес для вывода <a href="https://www.mexc.com/user/withdraw-address?currency=USDT">ТУТ</a>
+2) Включите галочку <a href="https://www.mexc.com/user/security">тут</a> на Fast Withdrawal
+3) После этого ваш кошелёк отобразится, и вы сможете выводить баланс не заходя на аккаунт
+
+Выберите кошелёк из адресной книги MEXC. Показаны только адреса для USDT в сети BEP20 — найдено: {count}.</s>
+    <s key="wfa_no_wallets">❌ В адресной книге MEXC для этого аккаунта нет ни одного адреса для USDT в сети BEP20.
+
+Откройте на бирже: <b>Профиль → Адресная книга вывода</b>, добавьте адрес для USDT в сети BEP20 — и попробуйте снова.</s>
+    <s key="wfa_ask_amount">Адрес: <code>{address}</code>
+
+Баланс:
+• Спотовый: <b>{spot}</b>
+• Фьючерсный: <b>{futures}</b>
+• Общий: <b>{total}</b>
+
+Введите сумму USDT, которую нужно вывести:</s>
+    <s key="wfa_invalid_amount">❌ Введите положительное число.</s>
+    <s key="wfa_amount_exceeds">❌ Сумма <b>{requested} USDT</b> превышает доступный баланс <b>{total}</b>. Введите меньшую сумму.</s>
+    <s key="wfa_confirm">🔍 Проверьте данные:
+
+Аккаунт: <b>{account}</b>
+Сеть: <b>BNB Smart Chain (BEP20)</b>
+Адрес: <code>{address}</code>
+Сумма: <b>{amount} USDT</b>
+
+Баланс:
+• Спотовый: {spot}
+• Фьючерсный: {futures}
+• Будет переведено с фьючерсного кошелька на спотовый: <b>{transfer}</b>
+
+Подтвердить вывод?</s>
+    <s key="wfa_step_check">⏳ Проверяю балансы…</s>
+    <s key="wfa_step_fast_withdraw_check">🔐 Проверяю Fast Withdrawal…</s>
+    <s key="wfa_step_transfer">⏳ Перевожу <b>{amount} USDT</b> с фьючерсного кошелька на спотовый…</s>
+    <s key="wfa_step_wait">⏳ Жду зачисления средств на спотовый кошелёк…</s>
+    <s key="wfa_step_withdraw">⏳ Отправляю заявку на вывод…</s>
+    <s key="wfa_track_pending">⏳ <b>Вывод обрабатывается биржей…</b>
+
+Аккаунт: <b>{account}</b>
+Сумма: <b>{amount} USDT</b>
+Адрес: <code>{address}</code>
+
+Ожидайте уведомление</s>
+    <s key="wfa_track_success">✅ <b>Вывод выполнен</b>
+
+Аккаунт: <b>{account}</b>
+Сумма: <b>{amount} USDT</b> (получено: {actual} USDT, комиссия {fee})
+Адрес: <code>{address}</code>
+TxHash: <a href="{explorer}"><code>{txid_short}</code></a></s>
+    <s key="wfa_track_rejected">❌ <b>Биржа отклонила вывод</b>
+
+Аккаунт: <b>{account}</b>
+Сумма: <b>{amount} USDT</b>
+Адрес: <code>{address}</code>
+Причина: <i>{reason}</i></s>
+    <s key="wfa_track_timeout">⚠️ <b>Не смогли получить статус транзакции</b>
+
+Аккаунт: <b>{account}</b>
+Сумма: <b>{amount} USDT</b>
+Адрес: <code>{address}</code></s>
+    <s key="wfa_success">✅ <b>Заявка на вывод создана</b>
+
+Аккаунт: <b>{account}</b>
+Сеть: BNB Smart Chain (BEP20)
+Адрес: <code>{address}</code>
+Сумма: <b>{amount} USDT</b>
+
+Дождитесь зачисления средств в сети.</s>
+    <s key="wfa_err_insufficient">❌ Недостаточно средств на аккаунте для вывода этой суммы.</s>
+    <s key="wfa_err_min_amount">❌ Сумма меньше минимальной для этой сети.</s>
+    <s key="wfa_err_address">❌ Биржа отклонила адрес кошелька. Проверьте его и попробуйте снова.</s>
+    <s key="wfa_err_verify">❌ Бирже требуется дополнительное подтверждение для этого вывода. Обратитесь в поддержку.</s>
+    <s key="wfa_err_fast_withdraw_off">❌ Для этого аккаунта на MEXC <b>не включён Fast Withdrawal</b>
+
+⭐️ Что сделать на MEXC:
+1) Добавьте адрес вывода <a href="https://www.mexc.com/user/withdraw-address?currency=USDT">здесь</a> (если ещё не добавили).
+2) Включите <a href="https://www.mexc.com/user/security">Fast Withdrawal</a> на странице безопасности.
+3) Вернитесь сюда и повторите вывод.</s>
+    <s key="wfa_err_frozen">❌ Вывод временно недоступен. Обратитесь в поддержку.</s>
+    <s key="wfa_err_limit">❌ Превышен лимит вывода. Обратитесь в поддержку.</s>
+    <s key="wfa_err_chain">❌ Биржа отклонила сеть вывода. Обратитесь в поддержку.</s>
+    <s key="wfa_err_token_expired">❌ Сессия аккаунта на бирже истекла. Обновите токен в настройках аккаунта и попробуйте снова.</s>
+    <s key="wfa_err_address_not_whitelisted">❌ Этот адрес не добавлен в адресную книгу MEXC для этого аккаунта.
+
+Откройте на бирже: <b>Профиль → Адресная книга вывода</b>, добавьте адрес для USDT в сети BEP20 — и попробуйте снова.</s>
+    <s key="wfa_err_unknown">❌ Не удалось создать заявку на вывод. Обратитесь в поддержку.</s>
+</locale>

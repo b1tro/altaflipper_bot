@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locale lang="en">
+    <s key="lang_name">🇬🇧 English</s>
+    <s key="choose_language">🌐 Выберите язык / Choose language / Оберіть мову:</s>
+    <s key="language_set">✅ Language set: English</s>
+
+    <s key="access_request_sent">📨 Access request sent.
+Please wait for admin approval.</s>
+    <s key="access_request_admin">🆕 Access request
+👤 {full_name}
+🔗 @{username}
+🆔 {user_id}</s>
+    <s key="access_approved_btn">✅ Approve</s>
+    <s key="access_declined_btn">❌ Decline</s>
+    <s key="access_approved_admin">✅ User approved</s>
+    <s key="access_declined_admin">❌ User declined</s>
+    <s key="access_declined_user">❌ Access denied</s>
+
+    <s key="main_menu">💼 Deposit: ${free} free{frozen_part}
+📊 Active sessions: {active_sessions}
+👥 Accounts: {accounts_count}</s>
+    <s key="main_menu_frozen">, ${frozen} frozen</s>
+
+    <s key="btn_start_trading">🚀 Start trading</s>
+    <s key="btn_my_accounts">👥 My accounts</s>
+    <s key="btn_active_sessions">📊 Active sessions</s>
+    <s key="btn_deposit">💰 Deposit</s>
+    <s key="btn_notifications">🔔 Notifications</s>
+    <s key="btn_instruction">📖 Instruction</s>
+    <s key="btn_support">🆘 Support</s>
+    <s key="btn_stats">📈 Stats</s>
+    <s key="btn_referrals">👥 Referrals</s>
+    <s key="btn_language">🌐 Language</s>
+    <s key="btn_admin">🛠 Admin panel</s>
+    <s key="btn_profile">👤 Profile</s>
+    <s key="btn_how_it_works">❓ How it works</s>
+    <s key="btn_withdraw">💸 Withdraw balance</s>
+    <s key="btn_change_language">🌐 Change language</s>
+    <s key="btn_admin_broadcast">📣 Broadcast</s>
+    <s key="btn_admin_codes">🎟 Invite codes</s>
+    <s key="btn_admin_refs">👥 Referrals</s>
+    <s key="btn_admin_frozen">🔒 Frozen</s>
+    <s key="btn_admin_trade_start">▶️ Force-start trading</s>
+    <s key="btn_back">⬅️ Back</s>
+    <s key="btn_refresh">🔄 Refresh</s>
+    <s key="btn_back_to_language">⬅️ Back to language</s>
+    <s key="btn_continue">▶️ Open menu</s>
+    <s key="btn_cancel">❌ Cancel</s>
+    <s key="btn_confirm">✅ Confirm</s>
+    <s key="btn_ref_withdraw">💸 Withdraw</s>
+    <s key="btn_ref_invitees">👥 My invites</s>
+    <s key="btn_ref_set_channel">📣 My channel for refs</s>
+    <s key="btn_ref_set_warmup">🔥 Warmup article</s>
+
+    <s key="ask_invite_code">🔐 Enter your invite code.
+
+You can get a code from:
+• an administrator
+• a user who invited you (referral code)</s>
+    <s key="invite_code_not_found">❌ No such code. Try again.</s>
+    <s key="invite_code_exhausted">❌ This code has reached its usage limit. Ask the owner for another one.</s>
+    <s key="invite_code_disabled">❌ This code is disabled. Ask for another one.</s>
+    <s key="invite_code_self">❌ You can't use your own code.</s>
+    <s key="invite_code_invalid">❌ Please enter a valid code.</s>
+    <s key="invite_code_ok_admin">✅ Code accepted. Welcome!</s>
+    <s key="invite_code_ok_ref">✅ Code accepted. You are now @{nick}'s referral.</s>
+
+    <s key="ref_program">👥 Referral program
+
+💰 Total earned: ${earned}
+💵 Available to withdraw: ${available}
+👤 Referrals: {used} / {max_inv}
+🎁 Bonus for new referrals: {ref_bonus}
+
+🔗 Your referral link:
+{link}
+
+🎟 Or enter the code manually:
+<code>{code}</code></s>
+    <s key="ref_pending_note">⏳ You have a pending withdrawal request for ${amount}.</s>
+    <s key="ref_invitees_header">👥 Your invitees ({used} of {max_inv}):</s>
+    <s key="ref_invitees_empty">No one has joined with your code yet.</s>
+    <s key="ref_invitees_total">Total from them: ${total}</s>
+    <s key="ref_withdraw_has_pending">⏳ You already have a pending request for ${amount}. Wait for it to be processed.</s>
+    <s key="ref_withdraw_below_min">❌ Minimum withdrawal: ${min}. Available: ${available}.</s>
+    <s key="ref_withdraw_ask_wallet">💸 Available: ${available}
+
+Enter your BEP-20 USDT address:</s>
+    <s key="ref_withdraw_invalid_wallet">❌ BEP-20 address must start with 0x and be 42 characters long. Try again.</s>
+    <s key="ref_withdraw_created">✅ Withdrawal request for ${amount} created.
+Address: <code>{wallet}</code>
+
+Wait for admin confirmation — the amount will be deducted only after payout.</s>
+    <s key="ref_payout_paid">✅ Referral payout of ${amount} confirmed.
+Thank you! The amount has been deducted from "Available to withdraw".</s>
+    <s key="ref_payout_declined">❌ Withdrawal request for ${amount} declined.
+The amount stays in "Available to withdraw" — you can submit again.</s>
+
+    <s key="session_stopped_kill_switch">🛑 Trading on account <b>{name}</b> has been stopped.
+
+Drawdown stop triggered: session loss {profit} exceeded the threshold {threshold}.
+The bot closed everything to limit losses.
+
+Balance at stop: ${current}
+Session profit: {profit}
+Collateral refund: ${refund}</s>
+
+    <s key="account_line_trading_inline">🟡 trading</s>
+    <s key="account_line_queued_inline">⏳ queued</s>
+    <s key="account_line_blocked_inline">🔒 blocked</s>
+    <s key="account_line_free_inline">🟢 free</s>
+    <s key="acc_status_trading_token">▶️ {symbol}</s>
+    <s key="acc_status_queued_token">⏳ {symbol}</s>
+
+    <s key="session_status_trading">▶️ Trading</s>
+    <s key="session_status_queued">⏳ Queued</s>
+    <s key="session_queue_position">📍 Queue position: {pos} of {total}</s>
+    <s key="session_time_profit">Time: {duration} | Profit: {pnl}</s>
+
+    <s key="main_menu_header">📒 This bot is designed to extract maximum profit from MEXC's 0-commission promo.
+
+Our channel: {channel}</s>
+    <s key="stats_header">📊 Server stats</s>
+    <s key="stats_server_n">Server {n}</s>
+    <s key="stats_server_free">⚪ Idle</s>
+    <s key="stats_server_uptime">{profit} · ⏱ {uptime} · {n_trades} trades</s>
+    <s key="stats_server_delay">🕒 Avg delay: {avg} sec</s>
+    <s key="stats_24h_header">📅 Last 24 hours:</s>
+    <s key="stats_24h_row">{symbol}: {amount} ({n} sessions)</s>
+    <s key="stats_24h_total">💰 Total 24h: {amount}</s>
+    <s key="stats_24h_top">🔥 Top token: {symbol}</s>
+    <s key="stats_24h_empty">No finished sessions yet.</s>
+    <s key="stats_top_header">🏆 Top tokens:</s>
+    <s key="stats_top_row">{symbol}{fire} ({amount}$/day)</s>
+    <s key="stats_top_footer">These are average results across all sessions over the last 24 hours at maximum balance❗️</s>
+    <s key="stats_top_empty">Not enough trade data for the last 24 hours yet.</s>
+    <s key="stats_hour_header">🏆 Top tokens</s>
+    <s key="stats_hour_row">{symbol}: {amount}/h</s>
+    <s key="stats_hour_max_proj">(At maximum volume ${vol})</s>
+    <s key="stats_hour_max_unknown">(At maximum volume: unknown)</s>
+    <s key="stats_hour_empty">No data for the last hour yet.</s>
+    <s key="hot_token_broadcast">🔥 <b>Hot token: {symbol}</b>
+
+Sessions running now: <b>{sessions}</b>
+Average per hour: <b>{avg}/h</b>
+{max_line}</s>
+    <s key="hot_token_max_proj">At maximum volume: <b>${vol}</b></s>
+    <s key="hot_token_max_unknown">At maximum volume: <b>unknown</b></s>
+    <s key="hot_token_btn_stats">📊 Open statistics</s>
+    <s key="hot_token_btn_choose">🎯 Choose token</s>
+    <s key="hot_token_btn_mute">🔕 Mute such alerts</s>
+    <s key="hot_token_muted">OK, you won't get hot-token alerts anymore. Turn back on in Profile → Notifications.</s>
+
+    <s key="start_no_tokens_left">❌ All tokens are already trading on this account. Wait for a session to finish or pick another account.</s>
+    <s key="start_token_already_active">❌ Account <b>{name}</b> already has an active session on {symbol}. A second one is not allowed.</s>
+    <s key="start_token_race">❌ This account already has an active session on {symbol}.</s>
+
+    <s key="accounts_empty">📭 No accounts added yet.</s>
+    <s key="accounts_header">👥 Your accounts:</s>
+    <s key="account_line_free">#{n} <b>{name}</b> — ${balance} • 🟢 free</s>
+    <s key="account_line_trading">#{n} <b>{name}</b> — ${balance} • 🟡 trading</s>
+    <s key="account_line_risk">#{n} <b>{name}</b> — ${balance} • 🔴 risk confirmation</s>
+    <s key="btn_add_account">➕ Add account</s>
+    <s key="add_account_ask_token">🔑 Send the account token (starts with WEB...).</s>
+    <s key="btn_where_to_get_token">❓ Where to get the token?</s>
+    <s key="token_invalid_prefix">❌ Token must start with <b>WEB</b>.</s>
+    <s key="token_check_failed">❌ Failed to fetch balance with this token. Check it.</s>
+    <s key="token_duplicate">❌ This token is already linked to account <b>{name}</b>. Add a different one.</s>
+    <s key="account_added">✅ Account <b>{name}</b> added.
+💵 Current balance: ${balance}</s>
+    <s key="account_edit_ask_token">🔑 Send new token for account #{n} (starts with WEB...).</s>
+    <s key="account_deleted">🗑 Account #{n} removed.</s>
+    <s key="account_refreshed">🔄 Balance of account #{n}: ${balance}</s>
+    <s key="account_invalid">⚠️ Account #{n} is invalid.</s>
+    <s key="ask_account_name">✏️ Enter the account name.</s>
+
+    <s key="sessions_empty">📭 No active sessions.</s>
+    <s key="sessions_header">📊 Active sessions:</s>
+    <s key="session_line"><b>{name}</b> · {symbol}
+{bar}  {pct}%
+${current} → ${target}  ({pnl})</s>
+
+    <s key="deposit_ask_amount">💰 Enter deposit amount in USDT (min 1, max 2 decimals).</s>
+    <s key="deposit_amount_invalid">❌ Invalid amount. Min 1, max 2 decimals.</s>
+    <s key="deposit_invoice">💳 Send exactly <b>${amount}</b> USDT via <b>BEP20</b> to:
+<code>{wallet}</code>
+
+⏳ Payment window: {minutes} min.
+ℹ️ Payment is identified by exact amount.</s>
+    <s key="deposit_credited">✅ Deposit received: +${amount} USDT</s>
+    <s key="deposit_expired">⏳ Payment window expired.</s>
+
+    <s key="notif_status_on">🔔 Notifications: ON</s>
+    <s key="notif_status_off">🔕 Notifications: OFF</s>
+    <s key="notif_description">You receive service notifications and end-of-trading results.</s>
+    <s key="btn_notif_on">🔔 Enable</s>
+    <s key="btn_notif_off">🔕 Disable</s>
+
+    <s key="instruction_text">📖 <b>Instruction</b>
+
+1️⃣ Open MEXC website, log in.
+2️⃣ DevTools → Application → Cookies.
+3️⃣ Find <code>uc_token</code> (value starts with <b>WEB</b>).
+4️⃣ Copy and add it as a new account in the bot.
+
+💼 MEXC balance acts as collateral ({pct}% of target). Example: $500 target → balance must be ≥ ${need}.</s>
+
+    <s key="support_text">🆘 Support: @{username}</s>
+
+    <s key="stats_header">📈 Stats for 3 hours:</s>
+    <s key="stats_line">{symbol}: {amount}</s>
+    <s key="stats_total">💰 TOTAL for 3 hours: {amount}</s>
+    <s key="stats_empty">No sessions in this period yet.</s>
+
+    <s key="start_no_accounts">📭 No free accounts. Add an account in "My accounts".</s>
+    <s key="start_pick_account">👥 Pick an account:</s>
+    <s key="start_pick_token">🪙 Pick a token:</s>
+    <s key="token_load_empty">🟢 free</s>
+    <s key="token_load_low">🟢 free</s>
+    <s key="token_load_mid">🟡 queue {n}</s>
+    <s key="token_queue_suffix"> · {n} in queue</s>
+    <s key="token_load_high">🔴 queue {n}</s>
+    <s key="start_ask_target">🎯 Current balance: <b>${balance}</b>
+Enter target in $ (min ${min}, max ${max}).</s>
+    <s key="start_target_invalid">❌ Invalid target. Allowed ${min}–${max}.</s>
+    <s key="start_ask_leverage">⚡ Enter leverage ({min}–{max}). Available for token: {max}.</s>
+    <s key="start_leverage_invalid">❌ Leverage out of range. Minimum 1, maximum depends on the token.</s>
+    <s key="start_confirm">🧾 Confirm launch:
+👤 Account: <b>{name}</b>
+🪙 Token: <b>{symbol}</b>
+💵 Balance: ${balance}
+🎯 Target: ${target}
+⚡ Leverage: {leverage}x
+🔒 Freeze: ${freeze}</s>
+    <s key="start_probe_running">🔄 Running pre-flight check…
+Placing a test order on MEXC, this takes 2–5 seconds.</s>
+    <s key="start_probe_fail_token">❌ Launch cancelled
+
+MEXC rejected the test order. Check parameters and try again.</s>
+    <s key="start_probe_fail_risk">⚠️ Launch cancelled
+
+Account <b>{name}</b> requires risk-confirmation on MEXC. Visit mexc.com, complete verification, and try again.</s>
+    <s key="start_probe_fail_fee">⚠️ Launch cancelled
+
+Non-zero fee detected on <b>{symbol}</b> — launch requires zero taker/maker fees.</s>
+    <s key="start_probe_fail_rate_limit">⚠️ Launch cancelled
+
+MEXC is temporarily rate-limiting requests on <b>{symbol}</b> (Requests are too frequent). Please try again in a few minutes.</s>
+    <s key="start_probe_pos_freq_retry">⏱ Position-opening limit hit
+
+MEXC has temporarily limited your position-opening frequency. Switching to an extra delay and retrying the check in {wait}s (attempt {n}/{total}).
+
+Please wait — don't open trades manually.</s>
+    <s key="start_probe_fail_pos_freq">⚠️ Launch cancelled
+
+The position-opening limit on <b>{symbol}</b> didn't clear after several retries. Please try again a bit later.</s>
+    <s key="start_pick_kind">Account <b>{name}</b> · ${balance}
+
+What do you want to trade?</s>
+    <s key="start_btc_already_active">⚠️ Account <b>{name}</b> already has a BTC session running. Wait for it to finish.</s>
+    <s key="btc_info">Zero-fee farming on BTC💵
+
+Every month MEXC grants 1-30M of zero-fee volume on the BTC/USDT pair
+
+Approximate income:
+$200-400 per 5M of fees
+
+❗️Rules / explanation❗️
+
+- As soon as you get a fee charged - DO NOT TRADE THIS PAIR yourself, because if you start trading ON YOUR OWN, MEXC will charge a fee
+
+- The bot starts farming ONLY when the market is good (this happens at night and may take up to 2-3 days, details @Pnl_mexc_soft)
+
+- For BTC no insurance deposit is used, but before launch @Pnl_mexc_soft will contact you and ask to add the bot's wallet
+
+- Minimum starting balance is $100 (if this is a problem - message @Pnl_mexc_soft)
+
+If you have friends or several accounts - you can add them, they will all be farmed for roughly the same profit
+
+❗️BOT commission - {pct}% OF NET INCOME❗️</s>
+    <s key="session_stopped_drawdown">⛔ Trading on account <b>{name}</b> stopped: drawdown protection triggered.</s>
+    <s key="session_stopped_fee">⛔ Trading on account <b>{name}</b> stopped: MEXC charged fees on {symbol}. Collateral refunded.</s>
+    <s key="session_stopped_other">⛔ Trading on account <b>{name}</b> stopped due to a technical issue. Collateral refunded.</s>
+    <s key="session_stopped_tech">⛔ Trading on account <b>{name}</b> stopped for technical reasons. Collateral refunded, please try starting the session again later.</s>
+    <s key="session_finished">✅ Trading on account <b>{name}</b> ({symbol}) finished — target reached.</s>
+    <s key="start_btc_pending_approval">⏳ BTC session successfully added to the queue
+
+❗️Attention❗️
+
+The account will stay in the queue until a good market window opens (usually at night)
+
+If you want to queue many accounts or have questions — @{support}</s>
+    <s key="start_btc_leverage_clamped">ℹ️ The maximum leverage for your account is limited by the exchange. Leverage has been reduced to <b>{lev}x</b> — the session will start with it.</s>
+    <s key="session_stopped_zero_fee_low">⛔ BTC session on account <b>{name}</b> stopped: the account is near its zero-fee limit</s>
+    <s key="session_stopped_zero_fee_ended">⛔ BTC session on account <b>{name}</b> stopped: zero-fee promo is not active on this account</s>
+    <s key="session_stopped_zero_fee_target">✅ BTC session on account <b>{name}</b> finished: the target zero-fee volume has been used up. Collateral refunded.</s>
+    <s key="session_stopped_balance_insufficient">⛔ Trading on account <b>{name}</b> stopped: not enough funds on MEXC to open a position. Top up your MEXC account and start the session again.
+
+Balance: <b>${current}</b></s>
+    <s key="btc_session_probe_passed">✅ Probe on account <b>{name}</b> passed. Switching to full position size.</s>
+    <s key="btc_session_loss_restart">⚠️ Trade on account <b>{name}</b> went into loss $${loss} (≥ ${threshold}). Going back to probe phase.</s>
+    <s key="btc_session_cancelled_by_admin">❌ Your BTC session on account <b>{name}</b> was cancelled by the admin. Collateral refunded.</s>
+    <s key="btc_session_approved">✅ Your BTC session on account <b>{name}</b> was approved and queued.</s>
+    <s key="start_probe_fail_leverage">❌ Launch cancelled
+
+MEXC: max leverage for <b>{symbol}</b> is <b>{limit}x</b>, but <b>{lev}x</b> was selected. Lower the leverage to <b>{limit}x</b> (or below) and try again.</s>
+    <s key="start_probe_fail_leverage_nolimit">❌ Launch cancelled
+
+MEXC rejected the test order: leverage <b>{lev}x</b> exceeds the current limit for <b>{symbol}</b>. Try a lower leverage.</s>
+    <s key="start_probe_fail_leverage_region">❌ Launch cancelled
+
+MEXC caps the maximum leverage for your region at <b>{limit}</b>, and the selected leverage <b>{lev}x</b> on <b>{symbol}</b> exceeds it. Lower the leverage and try again. If the leverage is set by the bot, contact support.</s>
+    <s key="start_probe_fail_other">❌ Launch cancelled
+
+MEXC returned an error:
+<code>{message}</code></s>
+    <s key="start_probe_fail_token_expired">❌ Launch cancelled
+
+The token for account <b>{name}</b> has expired (the exchange session is no longer valid). Update the token in account settings and try again.</s>
+    <s key="session_stopped_token_expired">🔑 Session for account <b>{name}</b> stopped
+
+The token (web_cookie) appears to have expired — the exchange stopped responding. Update the token in account settings and start again.</s>
+    <s key="start_queued">✅ Account added to trading queue.</s>
+    <s key="start_insufficient_deposit">❌ Not enough deposit to freeze. Need ${need}, have ${have}.</s>
+    <s key="start_insufficient_balance">❌ Not enough funds on your MEXC account: ${have}. Starting with this leverage needs at least ${need}. Top up your MEXC account.</s>
+    <s key="start_warmup_warning">⚠️ Make sure you have sufficiently {link} your account.</s>
+    <s key="start_warmup_link_word">warmed up</s>
+    <s key="start_warmup_confirm_btn">✅ Yes, warmed up — to queue</s>
+    <s key="admin_warmup_url_title">🎓 «Warmed up account» link
+
+Current URL:
+{url}</s>
+    <s key="admin_warmup_url_ask">Send the new warmup guide URL.</s>
+    <s key="admin_warmup_url_saved">✅ URL updated:
+{url}</s>
+    <s key="admin_warmup_url_invalid">❌ Invalid URL. Must look like https://…</s>
+    <s key="admin_warmup_url_btn">🎓 Warmup: link</s>
+
+    <s key="session_finished_user">🎯 <b>Target reached!</b>
+
+🐾 Player · {symbol} / Server #{server_n}
+💰 Profit: +${profit}
+🕐 Time: {duration}
+📊 Start: ${start} → End: ${end}</s>
+
+    <s key="session_stopped_risk">⚠️ Trading on account <b>{name}</b> has been paused.
+
+MEXC requires risk-confirmation. Visit mexc.com and complete verification, then you can start a new session.
+
+Balance at stop: <b>${current}</b></s>
+    <s key="session_stopped_leverage">⚠️ Trading on account <b>{name}</b> has been stopped.
+
+MEXC reduced the available leverage on <b>{symbol}</b> below the selected one. Start a new session with a lower leverage.
+
+Balance: <b>${current}</b></s>
+    <s key="session_stopped_leverage_limit">⚠️ Trading on account <b>{name}</b> has been stopped.
+
+MEXC: max leverage on <b>{symbol}</b> is <b>{limit}x</b>, below the selected one. Start a new session with leverage no higher than <b>{limit}x</b>.
+
+Balance: <b>${current}</b></s>
+    <s key="session_stopped_balance">⚠️ Trading on account <b>{name}</b> has been stopped.
+
+Insufficient funds on the MEXC futures account for the next order.
+
+Balance: <b>${current}</b></s>
+    <s key="session_stopped_balance_low">⚠️ Trading on account <b>{name}</b> has been stopped.
+
+Not enough funds to place trades. Please check — money may be sitting on the spot wallet, or it might really be insufficient.
+
+Minimum required on futures: <b>${need}</b>
+Currently available: <b>${have}</b>
+Shortfall: <b>${short}</b>
+
+💡 We recommend topping up by <b>${recommend}</b> (15% safety margin over the minimum).</s>
+    <s key="session_stopped_throttled">🛑 Trading on account <b>{name}</b> has been stopped.
+
+MEXC has rate-limited your account (Requests are too frequent). Trading cannot continue right now — please restart later.
+
+Balance: <b>${current}</b></s>
+    <s key="session_pos_freq_delays_forked">⏱ Position-opening frequency on account <b>{name}</b> has been limited by the exchange.
+
+To avoid a ban, we increased the delay between trades to <b>{dmin}–{dmax} sec</b> (random within this range). The session keeps running, there will just be fewer trades.
+
+Token: <b>{symbol}</b></s>
+    <s key="session_pos_freq_delays_restored">✅ Delays for account <b>{name}</b> have been restored to normal.
+
+The frequency limit on token <b>{symbol}</b> has cleared — the session is trading at normal pace again.</s>
+    <s key="session_stopped_pos_freq_persist">🛑 Trading on account <b>{name}</b> has been stopped.
+
+Even with the increased delay ({dmin}–{dmax} sec) MEXC keeps limiting the position-opening frequency on token <b>{symbol}</b>. Deposit refunded.
+
+Please wait 20+ minutes before restarting.
+
+Our channel: @mexc_softs
+Support: @Pnl_mexc_soft</s>
+    <s key="session_cooldown_bumped">⏱ Delay for account <b>{name}</b> changed ({old} sec → <b>{new} sec</b>) ✅
+
+<b>Reason:</b> rate limit
+
+MEXC has rate-limited orders on token <b>{symbol}</b> for this account — fewer trades will happen. You can use this account for a different token without this limit.</s>
+    <s key="session_stopped_rate_limit_persistent">🛑 Session on account <b>{name}</b> stopped.
+
+Increasing the delay to {new_cd} sec did not help — MEXC keeps rate-limiting <b>{symbol}</b> on your account.
+
+Balance: <b>${current}</b>
+
+💰 Deposit refunded to free balance. Try this account on a different token or wait 30–60 minutes and restart.</s>
+    <s key="session_stopped_fee">⚠️ Trading on account <b>{name}</b> has been stopped.
+
+❌ MEXC started charging fees on <b>{symbol}</b> (taker={taker} maker={maker}).
+Zero-fee status is gone — without it, trading on the account is blocked.
+
+Balance at stop: ${current}
+Session profit: {profit}
+Collateral refund: ${refund}</s>
+    <s key="session_stopped_other">⚠️ Trading on account <b>{name}</b> has been stopped.
+
+Reason: <code>{reason}</code>
+
+Balance: <b>${current}</b></s>
+
+    <s key="admin_menu">⚙️ Admin panel</s>
+    <s key="btn_admin_users">👤 Users</s>
+    <s key="btn_admin_balance">💰 Balances</s>
+    <s key="btn_admin_tokens">🪙 Tokens</s>
+    <s key="btn_admin_servers">🖥 Servers</s>
+    <s key="btn_admin_wallet">💳 Wallet</s>
+    <s key="btn_admin_script">📦 Scripts</s>
+    <s key="btn_admin_multiplier">✖️ Stats multiplier</s>
+    <s key="btn_admin_default_pct">⚖️ Default collateral %</s>
+    <s key="btn_admin_sessions">📊 Sessions</s>
+    <s key="btn_admin_blocked">🚫 Blocked accounts</s>
+    <s key="btn_admin_token_stats">📈 Token stats</s>
+    <s key="btn_admin_config">⚙️ Configuration</s>
+    <s key="admin_only">⛔ Admin only.</s>
+
+    <s key="account_blocked_withdraw">🚨 Trading on account <b>{name}</b> has been stopped.
+An unexpected balance withdrawal was detected.
+Start: ${start}$ → last known: ${last}$ → now: ${current}$
+Withdrawn: -${delta}$.
+
+Please contact support.</s>
+
+    <s key="account_blocked_fee">🚨 Trading on account <b>{name}</b> has been stopped.
+MEXC reports non-zero fees for {symbol}: taker={taker}, maker={maker}.
+Check your zero-fee status and contact support.</s>
+
+    <s key="not_approved">⏳ Wait for admin approval.</s>
+    <s key="generic_error">⚠️ Error. Try again.</s>
+
+    <s key="profile_header">💎 Profile
+━━━━━━━━━━━━━━━━━━━━
+
+👥 Accounts: {accounts_count} · active {active_sessions}
+💼 Bot balance: <b>${balance_total}</b>
+   • Available: ${balance_free}
+   • In sessions: ${balance_frozen}
+💸 Bot fee: <b>{fee_pct}%</b>{fee_pct_note}
+
+📅 Last 24h:
+🎯 Trades: {trades_24h}
+💰 PnL: {pnl_24h}
+📦 Volume: ${volume_24h}
+
+📊 Total:
+🎯 Trades: {trades}
+💰 PnL: {pnl}
+📦 Volume: ${volume}
+🎯 Limit: ${limit_used} / ${limit_total}
+
+🤝 Referrals:
+💵 Earned total: <b>${ref_earned}</b>
+💼 Available to withdraw: <b>${ref_available}</b></s>
+    <s key="profile_btc_active">₿ BTC sessions running on servers: <b>{count}</b></s>
+
+    <s key="how_it_works_text">❓ How it works
+
+MEXC is running a zero-fee promotion. Our software exploits the spread on futures and, by doing many trades, turns it into profit.
+
+Our channel: {channel}
+
+
+2️⃣ Why -pnl accounts?
+
+Zero fees on MEXC are kept for old warmed-up accounts that have over 1500 in losses in the past 365 days.
+https://futures.mexc.com/analysis
+
+3️⃣ How does the bot work?
+
+Add a webtoken — the bot starts trading.
+It finds the spread and runs many transactions. Roughly $0.4 profit per trade.
+
+4️⃣ How much can I earn?
+
+Before farming, warm up the account — instructions: {warmup_url}
+Aim for $200–900 profit a day. Going over may strip the zero-fee status or trigger risk control.
+
+5️⃣ How does the software work?
+
+1) Make a deposit from $10
+2) Add a webtoken and choose a token to trade
+3) Turn it on and wait until the bot hits the target
+
+Example: bot goes 100 → 1000$. Net profit is $900; the bot takes its cut (current % — ask support or {channel}).</s>
+
+    <s key="withdraw_choose">💸 Withdraw
+
+Choose which balance to withdraw:
+
+💼 <b>Main balance</b>
+Available: ${main_avail}
+Min: ${main_min}
+
+👥 <b>Referral balance</b>
+Available: ${ref_avail}
+Min: ${ref_min}</s>
+    <s key="btn_withdraw_main">💼 Main — ${amount}</s>
+    <s key="btn_withdraw_ref">👥 Referral — ${amount}</s>
+    <s key="withdraw_main_below_min">❌ Minimum withdrawal: ${min}. Available: ${available}.</s>
+    <s key="withdraw_main_has_pending">⏳ You already have a pending request for ${amount}.</s>
+    <s key="withdraw_main_ask_wallet">💸 Available: ${available}
+
+Enter your BEP-20 USDT address:</s>
+    <s key="withdraw_main_invalid_wallet">❌ BEP-20 address must start with 0x and be 42 characters long. Try again.</s>
+    <s key="withdraw_main_confirm">🔍 Review:
+
+Type: 💼 Main balance
+Amount: ${amount}
+Network: USDT BEP-20
+Wallet: <code>{wallet}</code>
+
+⚠️ After confirmation, the amount will be frozen until payout.</s>
+    <s key="withdraw_main_created">✅ Withdrawal request for ${amount} created.
+Address: <code>{wallet}</code>
+
+The amount has been frozen. Usually takes up to 24 hours.</s>
+    <s key="withdraw_main_paid">✅ Withdrawal of ${amount} completed.
+Address: <code>{wallet}</code></s>
+    <s key="withdraw_main_declined">❌ Withdrawal request for ${amount} declined. Funds returned to balance.</s>
+
+    <s key="btn_admin_main_min_withdraw">💵 Main balance min. withdraw</s>
+
+    <s key="broadcast_ask">📣 Broadcast
+
+Send any message to broadcast to all users:
+• text (with formatting)
+• photo / video / GIF
+• document / voice / sticker
+• media album
+
+Buttons and captions are preserved.</s>
+    <s key="broadcast_preview_header">👁 Preview (this is what users will see).
+Confirm broadcast.
+
+📊 Recipients: {recipients}</s>
+    <s key="broadcast_progress">📣 Broadcasting…
+
+✅ Delivered: {ok} / {total}
+🚫 Blocked: {blocked}
+⚠️ Errors: {failed}</s>
+    <s key="broadcast_done">✅ Broadcast finished
+
+📊 Summary:
+   Recipients: {total}
+   ✅ Delivered: {ok}
+   🚫 Blocked: {blocked}
+   ⚠️ Errors: {failed}
+   ⏱ Took: {duration}</s>
+    <s key="broadcast_cancelled">❌ Broadcast cancelled.</s>
+    <s key="btn_broadcast_send">✅ Send</s>
+
+    <s key="deposit_admin_log">💰 Deposit credited
+
+User: {user_label}
+Amount: ${amount}
+TX: <code>{tx}</code>
+User balance after: ${balance_after}</s>
+    <s key="withdraw_main_admin_log">💸 Main balance withdrawal request
+
+User: {user_label}
+Amount: ${amount}
+Address: <code>{wallet}</code>
+Date: {date}
+
+User deposit all-time: ${deposit_total}
+Withdrawn all-time: ${withdrawn_all}
+
+User balance after freeze: ${balance_after}</s>
+
+    <!-- ============= WITHDRAW FROM ACCOUNT (WFA) ============= -->
+    <s key="btn_withdraw_from_account">💸 Withdraw from account</s>
+    <s key="btn_coupon">🎟 Coupon</s>
+    <s key="wfa_disabled">This feature is temporarily unavailable.</s>
+    <s key="wfa_no_accounts">❌ You have no accounts added.</s>
+    <s key="wfa_choose_account">💸 <b>Withdraw from account</b>
+
+Choose an account. Each button shows the total balance — spot and futures combined.</s>
+    <s key="wfa_choose_wallet">💼 Balance:
+• Spot: <b>{spot}</b>
+• Futures: <b>{futures}</b>
+• Total: <b>{total}</b>
+
+⭐️ <b>How to set up:</b>
+1) Add your withdrawal address <a href="https://www.mexc.com/user/withdraw-address?currency=USDT">HERE</a>
+2) Enable Fast Withdrawal <a href="https://www.mexc.com/user/security">here</a>
+3) After that your wallet will appear and you can withdraw without logging into your account
+
+Choose a wallet from your MEXC address book. Only USDT addresses on the BEP20 network are shown — found: {count}.</s>
+    <s key="wfa_no_wallets">❌ No USDT addresses on the BEP20 network were found in the MEXC address book for this account.
+
+On the exchange, open <b>Profile → Withdrawal Address Book</b>, add an address for USDT on the BEP20 network, then try again.</s>
+    <s key="wfa_ask_amount">Address: <code>{address}</code>
+
+Balance:
+• Spot: <b>{spot}</b>
+• Futures: <b>{futures}</b>
+• Total: <b>{total}</b>
+
+Enter the USDT amount you want to withdraw:</s>
+    <s key="wfa_invalid_amount">❌ Enter a positive number.</s>
+    <s key="wfa_amount_exceeds">❌ Amount <b>{requested} USDT</b> exceeds the available balance <b>{total}</b>. Enter a smaller amount.</s>
+    <s key="wfa_confirm">🔍 Please review:
+
+Account: <b>{account}</b>
+Network: <b>BNB Smart Chain (BEP20)</b>
+Address: <code>{address}</code>
+Amount: <b>{amount} USDT</b>
+
+Balance:
+• Spot: {spot}
+• Futures: {futures}
+• To be transferred from futures to spot: <b>{transfer}</b>
+
+Confirm withdrawal?</s>
+    <s key="wfa_step_check">⏳ Checking balances…</s>
+    <s key="wfa_step_fast_withdraw_check">🔐 Checking Fast Withdrawal…</s>
+    <s key="wfa_track_pending">⏳ <b>Withdrawal is being processed by the exchange…</b>
+
+Account: <b>{account}</b>
+Amount: <b>{amount} USDT</b>
+Address: <code>{address}</code>
+
+Wait for the notification</s>
+    <s key="wfa_track_success">✅ <b>Withdrawal completed</b>
+
+Account: <b>{account}</b>
+Amount: <b>{amount} USDT</b> (received: {actual} USDT, fee {fee})
+Address: <code>{address}</code>
+TxHash: <a href="{explorer}"><code>{txid_short}</code></a></s>
+    <s key="wfa_track_rejected">❌ <b>The exchange rejected the withdrawal</b>
+
+Account: <b>{account}</b>
+Amount: <b>{amount} USDT</b>
+Address: <code>{address}</code>
+Reason: <i>{reason}</i></s>
+    <s key="wfa_track_timeout">⚠️ <b>Could not fetch transaction status</b>
+
+Account: <b>{account}</b>
+Amount: <b>{amount} USDT</b>
+Address: <code>{address}</code></s>
+    <s key="wfa_step_transfer">⏳ Transferring <b>{amount} USDT</b> from the futures wallet to the spot wallet…</s>
+    <s key="wfa_step_wait">⏳ Waiting for funds to arrive in the spot wallet…</s>
+    <s key="wfa_step_withdraw">⏳ Submitting the withdrawal request…</s>
+    <s key="wfa_success">✅ <b>Withdrawal request submitted</b>
+
+Account: <b>{account}</b>
+Network: BNB Smart Chain (BEP20)
+Address: <code>{address}</code>
+Amount: <b>{amount} USDT</b>
+
+Wait for the funds to arrive on the network.</s>
+    <s key="wfa_err_insufficient">❌ Not enough funds on the account to withdraw this amount.</s>
+    <s key="wfa_err_min_amount">❌ The amount is below the minimum required for this network.</s>
+    <s key="wfa_err_address">❌ The exchange rejected the wallet address. Check it and try again.</s>
+    <s key="wfa_err_verify">❌ The exchange requires additional verification for this withdrawal. Contact support.</s>
+    <s key="wfa_err_fast_withdraw_off">❌ <b>Fast Withdrawal is not enabled</b> for this MEXC account
+
+⭐️ What to do on MEXC:
+1) Add the withdrawal address <a href="https://www.mexc.com/user/withdraw-address?currency=USDT">here</a> (if you haven't already).
+2) Enable <a href="https://www.mexc.com/user/security">Fast Withdrawal</a> on the security page.
+3) Come back and try again.</s>
+    <s key="wfa_err_frozen">❌ Withdrawals are temporarily unavailable. Contact support.</s>
+    <s key="wfa_err_limit">❌ Withdrawal limit exceeded. Contact support.</s>
+    <s key="wfa_err_chain">❌ The exchange rejected the selected network. Contact support.</s>
+    <s key="wfa_err_token_expired">❌ The exchange session for this account has expired. Update the token in account settings and try again.</s>
+    <s key="wfa_err_address_not_whitelisted">❌ This address is not in the MEXC address book for this account.
+
+On the exchange, open <b>Profile → Withdrawal Address Book</b>, add an address for USDT on the BEP20 network, then try again.</s>
+    <s key="wfa_err_unknown">❌ Could not submit the withdrawal request. Contact support.</s>
+</locale>
