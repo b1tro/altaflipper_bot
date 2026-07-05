@@ -4,3 +4,5 @@ __pycache__
 .DS_Store
 google_credentials.json
 altaflipper_locales_another_bot
+generated_configs
+images
